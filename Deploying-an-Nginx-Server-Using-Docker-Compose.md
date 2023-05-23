@@ -3,7 +3,7 @@ This guide is intended for developers and system administrators who want to secu
 
 We will be creating a `docker-compose.yml` file in which we will define the configuration of our Nginx container.
 
-### Prerequisites
+## Prerequisites
 - Docker and Docker Compose installed on your system.
 - Familiarity with basic Docker concepts such as containers, images, and volumes.
 
@@ -42,7 +42,7 @@ services:
       - VARNISH_SIZE=80G
     network_mode: "host"
 ```
-
+## Nginx configuration
 This code defines a single service called `nginx`. The `image` property specifies the Docker image that should be used, in this case `nginx:stable`.
 
 The `container_name` property sets the name of the container to be created. In our case, we've set it to `nginx`.
@@ -54,7 +54,7 @@ The `volumes` property maps directories on the host machine to directories insid
 The `network_mode` property sets the network mode for the container. In our case, we're setting it to `host`.
 
 
-### varnish part
+## Varnish configurations
 The "image" property specifies which Docker image to use for Varnish. In this case, we're using the "varnish:stable" image.
 
 The "container_name" property sets the name of your Varnish container.
